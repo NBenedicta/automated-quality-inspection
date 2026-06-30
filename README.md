@@ -67,23 +67,6 @@ Annotated Output + CSV Report
 
 ---
 
-## Project Structure
-
-```text
-quality_inspection/
-│
-├── images/
-├── results/
-├── screenshots/
-├── inspection/
-├── inspect_parts.py
-├── generate_dataset.py
-├── inspection_report.csv
-└── README.md
-```
-
----
-
 ## Example Results
 
 ### Failed Gear Inspection
@@ -102,7 +85,7 @@ quality_inspection/
 ---
 
 ## Inspection Demo
-![Inspection Demo](screenshots/Inspection_Recording.mp4)
+![Inspection Demo](screenshots/Inspection_Recording.gif)
 
 
 ---
