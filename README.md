@@ -87,22 +87,22 @@ quality_inspection/
 ## Example Results
 
 ### Failed Gear Inspection
-![Failed Gear Inspection](screenshots/gear_bad_1.jpg)
+![Failed Gear Inspection](screenshots/gear_bad_1.png)
 
 ---
 
 ### Failed Washer Inspection
-![Failed Washer Inspection](screenshots/washer_bad_1.jpg)
+![Failed Washer Inspection](screenshots/washer_bad_1.png)
 
 ---
 
 ### Failed Nut Inspection
-![Failed Nut Inspection](screenshots/nut_bad_1.jpg)
+![Failed Nut Inspection](screenshots/nut_bad_1.png)
 
 ---
 
 ## Inspection Demo
-![Inspection Demo](screenshots/Inspection_Recording.gif)
+![Inspection Demo](screenshots/Inspection_Recording.mp4)
 
 
 ---
