@@ -1,0 +1,13 @@
+inspection_id,filename,part_type,actual_label,predicted_label,area,area_difference,result
+1,gear_bad_1.jpg,gear,FAIL,FAIL,60717,2472,CORRECT
+2,gear_bad_2.jpg,gear,FAIL,FAIL,60687,2502,CORRECT
+3,gear_good_1.jpg,gear,PASS,PASS,63186,3,CORRECT
+4,gear_good_2.jpg,gear,PASS,PASS,63189,0,CORRECT
+5,nut_bad_1.jpg,nut,FAIL,FAIL,48259,8153,CORRECT
+6,nut_bad_2.jpg,nut,FAIL,FAIL,32328,24084,CORRECT
+7,nut_good_1.jpg,nut,PASS,PASS,56418,-6,CORRECT
+8,nut_good_2.jpg,nut,PASS,PASS,56412,0,CORRECT
+9,washer_bad_1.jpg,washer,FAIL,FAIL,39603,32741,CORRECT
+10,washer_bad_2.jpg,washer,FAIL,FAIL,65424,6920,CORRECT
+11,washer_good_1.jpg,washer,PASS,PASS,72342,2,CORRECT
+12,washer_good_2.jpg,washer,PASS,PASS,72344,0,CORRECT
